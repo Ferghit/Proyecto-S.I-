@@ -1,0 +1,7 @@
+/* Nexus Gaming - App CSS (Vite entry point) */
+/* Los estilos principales están en public/css/styles.css */
+/* Este archivo es el entry point de Vite/Tailwind si se requiere en el futuro */
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;

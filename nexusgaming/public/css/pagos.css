@@ -1,0 +1,66 @@
+.pago-wrapper {
+    min-height: 80vh;
+    background-color: #d0d0d0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 40px 20px;
+}
+.pago-card {
+    background: #2c2f35;
+    border-radius: 20px;
+    padding: 40px;
+    width: 100%;
+    max-width: 900px;
+    color: #fff;
+}
+.pago-card h3.title {
+    font-size: 22px;
+    font-weight: 700;
+    color: #fff;
+    margin-bottom: 25px;
+    border-bottom: 3px solid #FF5A2C;
+    padding-bottom: 10px;
+}
+.inputBox { margin-bottom: 18px; }
+.inputBox span { font-size: 13px; color: #aaa; display: block; margin-bottom: 5px; }
+.inputBox input {
+    width: 100%;
+    background: #515966;
+    border: 0;
+    border-radius: 8px;
+    padding: 12px 15px;
+    color: #fff;
+    outline: none;
+    font-size: 15px;
+}
+.inputBox input::placeholder { color: #ccc; }
+.inputBox img { max-width: 200px; margin-top: 8px; }
+.submit-btn {
+    display: block;
+    width: 100%;
+    padding: 14px;
+    background: #FF5A2C;
+    color: #fff;
+    border: none;
+    border-radius: 10px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    margin-top: 20px;
+    transition: background 0.3s;
+}
+.submit-btn:hover { background: #e04b22; }
+.resumen-juego {
+    background: #3a3f4a;
+    border-radius: 12px;
+    padding: 20px;
+    margin-bottom: 25px;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+.resumen-juego img { width: 80px; height: 60px; object-fit: cover; border-radius: 8px; }
+.resumen-juego h5 { color: #fff; margin: 0; font-size: 16px; }
+.resumen-juego p { color: #FF5A2C; margin: 0; font-weight: 700; font-size: 18px; }
+.is-invalid-custom { border: 1px solid red !important; }
